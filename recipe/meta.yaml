@@ -1,17 +1,17 @@
 {% set name = "compas_tna" %}
-{% set version = "0.2.0" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d965b8ce485a9f1b0b976b0acf7391fac3af9b4617c612b5b4de5bb5c505da9c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: b6528289048f21d37860fad5cbe8018dc066075ba562502f79765631d7d992de
 
 build:
   noarch: python
-  number: 2
+  number: 0
   script: {{ PYTHON }} -m pip install . --ignore-installed --no-cache-dir -vvv
 
 requirements:
